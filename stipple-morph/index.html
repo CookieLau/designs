@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Chronicle — Stipple Morph Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="frame">
+      <canvas id="c" aria-hidden="true"></canvas>
+      <h1>Atelier Chronicle</h1>
+      <!-- Transparent hit-target links overlaid on the canvas -->
+      <a data-box="wordmark" href="#home" aria-label="The Great Wave off Kanagawa (Home)">Atelier Chronicle</a>
+      <nav id="projects" aria-label="Masterpieces">
+        <a data-box="athens" data-state="athens" href="#athens">Athens</a>
+        <a data-box="creation" data-state="creation" href="#creation">Creation</a>
+        <a data-box="liberty" data-state="liberty" href="#liberty">Liberty</a>
+        <a data-box="starry" data-state="starry" href="#starry">Starry Night</a>
+        <a data-box="apollo" data-state="apollo" href="#apollo">Apollo 11</a>
+      </nav>
+      <div id="loading" aria-live="polite">Generating stipple point clouds…</div>
+    </div>
+    <div id="caption" aria-live="polite">Katsushika Hokusai — <em>The Great Wave off Kanagawa</em>, c. 1831</div>
+    <footer id="credit">
+      Stipple particle morph effect inspired by
+      <a href="https://promontorylabs.com/" target="_blank" rel="noopener noreferrer">Promontory Labs</a>.
+      Artworks &amp; photography via Wikimedia Commons (Public Domain).
+    </footer>
+  </div>
+
+  <!-- Minimal floating inspector bar to test parameters & custom images -->
+  <div id="controls" class="collapsed">
+    <button id="toggleControls" type="button" aria-expanded="false">Inspector</button>
+    <div id="controlsBody">
+      <div class="ctrl-row">
+        <label for="bgMsInput">Morph <span id="bgMsVal">1300ms</span></label>
+        <input id="bgMsInput" type="range" min="250" max="2600" step="50" value="1300">
+      </div>
+      <div class="ctrl-row">
+        <label for="jitterInput">PCG Jitter <span id="jitterVal">0.45</span></label>
+        <input id="jitterInput" type="range" min="0" max="0.9" step="0.05" value="0.45">
+      </div>
+      <div class="ctrl-row">
+        <label for="rendererSelect">Renderer</label>
+        <select id="rendererSelect">
+          <option value="webgl2" selected>WebGL2 (gl.POINTS)</option>
+          <option value="2d">Canvas 2D (ImageData)</option>
+        </select>
+      </div>
+      <div class="ctrl-row">
+        <label class="file-btn" for="uploadInput">Upload Custom Photo</label>
+        <input id="uploadInput" type="file" accept="image/*" hidden>
+      </div>
+      <div class="ctrl-meta" id="statsMeta">Dots: —</div>
+    </div>
+  </div>
+
+  <script src="assets/gallery-data.js"></script>
+  <script src="stipple.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
