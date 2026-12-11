@@ -13,7 +13,7 @@ A curated collection of remarkable visual and interactive web designs discovered
 
 | Project | Inspiration | Key Techniques | Demo | Skill |
 | --- | --- | --- | --- | --- |
-| **Atelier Chronicle** (`stipple-morph/`) | [Promontory Labs](https://promontorylabs.com/) | 1-bit serpentine Floyd-Steinberg stippling, constant-count (`N = 155,000`) dot pools, $O(N \log N)$ 2D KD-tree quantile matching, WebGL2 `gl.POINTS` + 32-bit PCG hash sub-pixel jitter, Canvas 2D fallback, interruptible `freeze()` cubic easing | [stipple-morph/index.html](./stipple-morph/index.html) | `stipple-morph` |
+| **Atelier Chronicle** (`stipple-morph/`) | [Promontory Labs](https://promontorylabs.com/) | 1-bit serpentine Floyd-Steinberg stippling, constant-count (`N = 155,000`) dot pools, $O(N \log N)$ 2D KD-tree quantile matching, WebGL2 `gl.POINTS` + 32-bit PCG hash sub-pixel jitter, Canvas 2D fallback, interruptible `freeze()` cubic easing | [stipple-morph/index.html](./stipple-morph/index.html) | [stipple-morph](./stipple-morph/skill/SKILL.md) |
 
 ## Running Demos Locally
 
